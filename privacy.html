@@ -23,13 +23,14 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 <nav><a href="#tr">Türkçe</a><a href="#en">English</a><span>·</span><a href="delete-account.html">Hesabını silmek / Delete your account</a><a href="support.html">Destek / Support</a></nav>
 <section id="tr" lang="tr">
 <h1>Sobe Gizlilik Politikası</h1>
-<p>Son güncelleme: 24 Kasım 2026</p>
+<p>Son güncelleme: 1 Aralık 2026</p>
 <p>Sobe, gününü planlamana ve plan bozulduğunda yeniden toparlamana yardım eden bir uygulamadır. Bu metin, Sobe'yi kullanırken hangi bilgilerinin tutulduğunu, neden tutulduğunu ve nasıl silebileceğini anlatır.</p>
 <h2>Topladığımız bilgiler</h2>
 <p><strong>Hesap bilgileri</strong></p>
 <ul>
-<li>E-posta adresin ve şifren (şifre yalnızca giriş servisimizde, şifrelenmiş olarak saklanır; biz göremeyiz).</li>
-<li>İstersen Profil'de sana nasıl hitap edeceğimizi (adını) yazabilirsin; selamlamada kullanılır ve hesabında saklanır. Doğum tarihini istemiyoruz.</li>
+<li>E-posta adresin ve hesabına verilen kullanıcı kimliği Supabase Auth'ta saklanır. E-posta ile kayıt olurken şifre oluşturursun; e-postana gönderilen kod adresini doğrular. Normal girişte e-posta ve şifre kullanılır. Şifreni unuttuğunda kayıtlı ve uygun bir hesaba sıfırlama kodu gönderilebilir. Şifren Supabase Auth tarafından doğrulanır; uygulama şifreni kendi veritabanında tutmaz.</li>
+<li>Kayıt olurken yazdığın ad hesap profiline eklenir ve Profil'de değiştirilebilir. Apple ile girişte Apple'dan adını ve e-posta adresini isteriz; Apple'ın e-postamı gizle seçeneği kullanılırsa yönlendirme adresi gelebilir. Doğum tarihini istemiyoruz.</li>
+<li>Tanıtım sonrası misafir olarak Plan'ı keşfedebilirsin. Bu aşamada Sobe hesabı oluşturulmaz; görev kaydetmek veya hesap gerektiren bir işlemi yapmak istediğinde kayıt/giriş istenir. Expo'nun uygulama güncelleme hizmeti misafirken de aşağıda anlatılan teknik verileri işleyebilir.</li>
 </ul>
 <p><strong>Senin oluşturduğun içerik</strong></p>
 <ul>
@@ -43,16 +44,19 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 <ul>
 <li>Sobe'ye gönderilen mesaj sayısı ve zamanı. Bunlar yalnızca günlük kullanım sınırını uygulamak ve tekrar gönderilen mesajları ayırt etmek için tutulur.</li>
 <li>Planlama Serisi için hesabına bağlı ziyaret günleri ve o günün hesabında kullanılan saat dilimi. Görev tamamlaman gerekmez; aynı gün tek kez sayılır. Kutlama hedeflerinin daha önce gösterilip gösterilmediği de hesabında tutulur.</li>
+<li>Supabase Auth giriş ve güvenlik olaylarını kaydeder. Oturum kayıtlarında IP adresi bulunabilir; bazı güvenlik olayları cihaz/tarayıcı bilgisi de içerebilir. Sobe kesin GPS konumunu istemez. Bu kayıtların saklanması Supabase'in hizmet ayarlarına ve politikalarına tabidir.</li>
+<li>Expo Updates, uygulama güncellemelerini sunmak ve hataları incelemek için rastgele bir kurulum kimliğini, başarısız güncelleme kimliklerini ve açılış hata bilgisini işler. Kurulum kimliği hizmetin çalışması ve kullanım analizi için kullanılır; reklam takibi için kullanılmaz.</li>
+<li>Destek için bize e-posta gönderirsen e-posta adresin, mesajın ve kendi eklediğin cihaz bilgisi posta hizmetinde işlenir. Destek mesajını göndermek isteğe bağlıdır.</li>
 </ul>
-<p><strong>Saklamadan kullandıklarımız</strong></p>
+<p><strong>Yalnız ilgili işlev için kullandıklarımız</strong></p>
 <ul>
-<li><strong>Takvimimi göster</strong> açıksa telefon takvimlerindeki dolu saatler Sobe'ye yalnızca o anki istek için gider (ayrıntısı aşağıda) ve sunucuda saklanmaz.</li>
-<li><strong>Sesle söyleme</strong>: Sobe sesini kaydetmez ve saklamaz; yalnızca yazıya dönen metin, yazdığın bir mesaj gibi gönderilir.</li>
+<li><strong>Takvimimi göster</strong> açıksa telefon takvimindeki dolu saat aralıkları ilgili planlama isteği için sunucuya gider. Etkinlik adları gönderilmez. Yapay zekâ isteğinde bu aralıklar Anthropic'e de iletilebilir; saklama koşulları aşağıdadır.</li>
+<li><strong>Sesle söyleme</strong>: Sobe ses kaydı oluşturup kendi sunucusuna yüklemez. Konuşma tanıma hizmetinin ürettiği metin, yazdığın mesaj gibi işlenir.</li>
 </ul>
 <p><strong>Toplamadıklarımız</strong></p>
 <ul>
-<li>Konumunu, rehberini, fotoğraflarını toplamıyoruz.</li>
-<li>Reklam göstermiyoruz, seni uygulamalar ya da siteler arasında izlemiyoruz, analitik ya da reklam ağı kullanmıyoruz.</li>
+<li>GPS ile kesin konumunu, rehberini veya fotoğraflarını uygulama özelliği olarak toplamıyoruz. Ağ bağlantısında IP adresin hizmet sağlayıcılar tarafından görülebilir.</li>
+<li>Reklam göstermiyoruz, reklam ağı kullanmıyoruz ve seni farklı uygulamalar veya siteler arasında reklam amacıyla izlemiyoruz. Expo Updates'in yukarıdaki sınırlı güncelleme kullanım analizi bunun dışındadır.</li>
 </ul>
 <h2>Bilgilerini nasıl kullanıyoruz</h2>
 <ul>
@@ -62,28 +66,31 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 </ul>
 <p>Bilgilerini satmıyoruz ve reklam amacıyla kullanmıyoruz.</p>
 <h2>Bilgilerini kimlerle paylaşıyoruz</h2>
-<p>Sobe'yi çalıştırmak için iki hizmet sağlayıcı kullanıyoruz:</p>
+<p>Sobe'yi çalıştırırken şu hizmetler devreye girer:</p>
 <ul>
-<li><strong>Supabase</strong>: Hesap girişi ve verilerin (görevler, gün saatleri, sohbetler) saklandığı altyapı.</li>
+<li><strong>Supabase</strong>: E-posta doğrulama ve şifre sıfırlama kodları, şifreli giriş, hesap/oturum kayıtları, görevler, gün saatleri, sohbetler, plan önerileri, izinler ve Planlama Serisi için altyapı.</li>
 <li><strong>Anthropic (Claude)</strong>: Sobe'nin cevaplarını üreten yapay zekâ. Açık izin verirsen Sobe'ye yazdığın mesaj, ilgili görevlerinin kimlik/başlık/tarih/saat/süre/durum bilgileri (plan isteğinde en fazla önümüzdeki yedi gün), uyanış ve uyku saatlerin, yerel gün/saat, saat dilimi ve yakın sohbet geçmişin cevap ve plan önerisi üretmek için Anthropic'e gönderilir. &quot;Takvimimi göster&quot; açıksa bugünün ve yarının dolu saat aralıkları da (yalnızca başlangıç ve bitiş saatleri, etkinlik adları olmadan) gönderilir. Hesap profilindeki adın, e-posta adresin ve şifren ayrıca eklenmez; bunları mesajına yazarsan mesajın parçası olarak gönderilir.</li>
+<li><strong>Expo Updates</strong>: Güncellemeleri dağıtır; yukarıda belirtilen kurulum kimliği ve hata bilgilerini işler.</li>
+<li><strong>Apple ve Google</strong>: Seçtiğin hesap girişi ve telefonundaki konuşma tanıma hizmeti kapsamında ilgili bilgileri işleyebilir. Destek için gönderdiğin e-posta ayrıca posta hizmeti üzerinden iletilir.</li>
 </ul>
-<p>Bu sağlayıcılar bilgilerini yalnızca bu hizmeti sunmak için işler. Yasal bir zorunluluk olmadıkça bilgilerini başka kimseyle paylaşmayız.</p>
+<p>Bilgilerini satmıyoruz. Sağlayıcıların kendi güvenlik, saklama ve yasal yükümlülükleri bulunabilir; bunların işlemlerini Sobe içindeki silme düğmesi tek başına geri alamaz.</p>
 <h2>Cihazında kalanlar</h2>
 <ul>
 <li><strong>Bildirimler</strong>: Görev, odak ve Planlama Serisi hatırlatmaları telefonunda yerel olarak planlanır; bunun için sunucuya bilgi gönderilmez. Profil'deki tek anahtar bunları yönetir ve yeni kurulumlarda varsayılan kapalıdır. Önceden yalnız görev hatırlatmalarını açtıysan bu tercihin korunur; seri bildirimi açık onayın olmadan başlamaz. O gün uygulamayı açmadıysan seri hatırlatması yerel saatle 20.00'de gelebilir. Adın bildirim metninde yalnız bu cihazda kullanılır; başka cihazdaki ziyaret bu cihazdaki bildirimi anında iptal edemeyebilir.</li>
 <li><strong>Telefon takvimine ekle</strong>: Açıksa görevlerin telefonunda ayrı bir &quot;Sobe&quot; takvimine yazılır.</li>
-<li><strong>Takvimimi göster</strong>: Varsayılan kapalıdır. Profil'den açarsan Sobe, telefonundaki takvimleri (&quot;Sobe&quot; takvimi hariç) okuyarak o günün dolu saatlerini Plan'da gösterir ve görevleri bu saatlerin üstüne koymaz. Etkinliklerin adları yalnız telefonunda kullanılır, hiçbir sunucuya gönderilmez. Günü Kurtar'da ve Sobe ile konuşurken yalnızca dolu saat aralıkları (başlangıç ve bitiş) gönderilir; bunlar saklanmaz. Tüm gün süren, &quot;müsait&quot; işaretli ve iptal edilen etkinlikler dikkate alınmaz. İstediğin zaman Profil'den kapatabilirsin.</li>
+<li><strong>Takvimimi göster</strong>: Varsayılan kapalıdır. Profil'den açarsan Sobe, telefonundaki takvimleri (&quot;Sobe&quot; takvimi hariç) okuyarak o günün dolu saatlerini Plan'da gösterir ve görevleri bu saatlerin üstüne koymaz. Etkinliklerin adları yalnız telefonunda kullanılır, hiçbir sunucuya gönderilmez. Günü Kurtar'da ve Sobe ile konuşurken dolu saat aralıkları (başlangıç ve bitiş) istekle birlikte gönderilir; ayrı bir takvim etkinliği kaydı olarak görev veritabanına eklenmez. Yapay zekâda Anthropic'e gönderilen aralıklar sağlayıcının saklama koşullarına tabi olabilir. Tüm gün süren, &quot;müsait&quot; işaretli ve iptal edilen etkinlikler dikkate alınmaz. İstediğin zaman Profil'den kapatabilirsin.</li>
 <li><strong>Sesle söyleme</strong>: Mikrofona bastığında konuşman, telefonunun kendi konuşma tanıma hizmetiyle (iPhone'da Apple, Android'de Google) yazıya çevrilir; bu hizmet sesini işlemek için kendi sunucularını kullanabilir. Sobe sesini kaydetmez, saklamaz ve kendi sunucularına göndermez. Bunun için ilk kullanımda mikrofon ve konuşma tanıma izni istenir; izni telefonunun Ayarlar'ından geri alabilirsin.</li>
-<li><strong>Günü kapat ve seri kutlaması</strong>: Günü hangi tarihte kapattığın ve seri kutlamasının o gün gösterilip gösterilmediği bu cihazda tutulur.</li>
+<li><strong>Planlama Serisi</strong>: Günlük ziyaret ve kutlama kayıtları hesabına bağlıdır; böylece farklı cihazlarda aynı seri görünür. Yerel bildirim tercihleri bu cihazda tutulur.</li>
 <li><strong>Dil seçimin</strong> telefonunda saklanır.</li>
 </ul>
 <h2>Yapay zekâ hakkında</h2>
 <p>Sobe'nin cevapları yapay zekâ ile üretilir ve hatalı olabilir. Sobe tıbbi, psikolojik, hukuki ya da mali tavsiye vermez. Yazarak istediğinde Sobe planındaki değişikliği önerir ve sen &quot;Plana uygula&quot;ya basmadan bir şey değişmez. Mikrofonla söylediğinde ise öneri doğrudan planına uygulanır; kartta &quot;Geri al&quot; ile birkaç dakika içinde geri alabilirsin.</p>
 <p>İlk Sobe yapay zekâ isteğinden önce bu paylaşım için ayrı izin sorarız. &quot;Şimdi değil&quot; seçeneğiyle reddedebilirsin; görevlerini elle yönetmeye ve Günü Kurtar'ı kullanmaya devam edebilirsin. İzin hesabında saklanır. Profil → Sobe yapay zekâ veri paylaşımı üzerinden istediğin zaman geri çekebilirsin; bundan sonraki yapay zekâ istekleri engellenir. Önceden gönderilmiş bir isteği geri almak mümkün değildir. Tekrar izin vermek istersen bir sonraki yapay zekâ kullanımında yeniden sorulur.</p>
 <h2>Bilgilerini ne kadar saklıyoruz</h2>
-<p>Bilgilerin hesabın açık olduğu sürece saklanır. Bir görevi sildiğinde o görev silinir. Sohbetlerin hesabında saklanır; Sobe aynı gün içindeki konuşmayı devam ettirmek için bugünkü sohbeti kullanır. Tüm sohbetlerini ve plan önerilerini Profil → Sohbet geçmişini sil ile istediğin zaman kalıcı olarak silebilirsin; plana eklenmiş görevlerin kalır. Hesabını sildiğinde tüm bilgilerin (görevlerin, bekleyen işlerin, gün saatlerin, sohbetlerin, önerilerin, bildirimlerin ve kullanım kayıtların) kalıcı olarak silinir.</p>
+<p>Sohbetlerin ve plan önerilerin hesabında saklanır. Profil → Sohbet geçmişini sil, sohbet kayıtlarını ve onlara bağlı önerileri kaldırır; plana uygulanmış görevler kalır. İstekleri tekrar işlemeden yanıtlamak için tutulan ayrı AI istek kayıtlarında mesaj ve yanıt kopyaları, ayrıca &quot;Bildir&quot; ile gönderdiğin cevap ve neden, yalnız sohbet geçmişini sildiğinde silinmez; hesap silinene kadar kalabilir. Hesabı silme işlemi Supabase Auth hesabını ve ona bağlı uygulama veritabanı kayıtlarını kaldırır. Hizmet sağlayıcıların günlükleri, yedekleri ve önceden iletilmiş verileri kendi saklama kurallarına tabi olabilir; bunların aynı anda silineceğini garanti etmiyoruz.</p>
+<p>Anthropic'in yayımladığı standart API koşullarında gönderilen girdi ve çıktıların genellikle 30 gün içinde silinmesi öngörülür; güvenlik, yasal yükümlülük veya özel sözleşme istisnaları vardır. Sobe'nin kullandığı Anthropic hesabının özel saklama ayarını bu metin doğrulamaz. Sobe'de sohbeti veya hesabı silmek, Anthropic'e daha önce gönderilmiş verileri anında silmez. Expo ve Supabase teknik kayıtları da kendi saklama koşullarına tabidir.</p>
 <h2>Hesabını silmek</h2>
-<p>Uygulamada <strong>Profil → Hesabı sil</strong> adımıyla hesabını ve tüm bilgilerini istediğin an silebilirsin. Silme işlemi geri alınamaz.</p>
+<p>Uygulamada <strong>Profil → Hesabı sil</strong> adımıyla hesabını ve hesaba bağlı uygulama veritabanı kayıtlarını silebilirsin. Bu işlem geri alınamaz; üçüncü taraf kayıtları için yukarıdaki saklama koşulları geçerlidir.</p>
 <h2>Hakların</h2>
 <p>Bilgilerine erişme, düzeltilmesini ya da silinmesini isteme hakkın var. Çoğunu uygulamanın içinden kendin yapabilirsin; diğer talepler için bize yazabilirsin. Türkiye'de yaşıyorsan 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki haklarını da kullanabilirsin.</p>
 <h2>Çocuklar</h2>
@@ -98,13 +105,14 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 <hr>
 <section id="en" lang="en">
 <h1>Sobe Privacy Policy</h1>
-<p>Last updated: 24 November 2026</p>
+<p>Last updated: 1 December 2026</p>
 <p>Sobe helps you plan your day and pull it back together when plans slip. This page explains what information Sobe keeps, why, and how you can delete it.</p>
 <h2>What we collect</h2>
 <p><strong>Account</strong></p>
 <ul>
-<li>Your email address and password (the password is stored only by our sign-in service, hashed; we cannot see it).</li>
-<li>If you like, you can tell us in Profile what to call you (your first name); it is used in the greeting and kept with your account. We do not ask for your date of birth.</li>
+<li>Your email address and assigned account ID are stored with Supabase Auth. You create a password when signing up by email; a code sent to your email verifies the address. Normal sign-in uses your email and password. If you forget your password, a reset code may be sent to a registered, eligible account. Supabase Auth verifies your password; the app does not store it in its own database.</li>
+<li>The name you enter when signing up is added to your account profile and can be changed in Profile. For Sign in with Apple, we request your name and email; Apple may provide a private relay address if you choose Hide My Email. We do not ask for your date of birth.</li>
+<li>You can explore Plan as a guest after the introduction. This does not create a Sobe account; saving a task or using another account feature prompts sign-up or sign-in. Expo's update service may still process the technical data described below during guest use.</li>
 </ul>
 <p><strong>Content you create</strong></p>
 <ul>
@@ -118,16 +126,19 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 <ul>
 <li>How many messages you send to Sobe and when, kept only to apply the daily limit and to tell repeated sends apart.</li>
 <li>Account-linked visit dates and the time zone used for each day of Planning Streak. Completing tasks is not required; each day counts once. We also keep which celebration milestones have already been shown to your account.</li>
+<li>Supabase Auth records sign-in and security events. Session records may contain an IP address, and some security events may include device or browser details. Sobe does not request your precise GPS location. These records are subject to Supabase's service settings and policies.</li>
+<li>Expo Updates processes a random installation identifier, failed update identifiers and launch error information to deliver updates and investigate failures. The installation identifier is used for service operation and usage analytics, not advertising tracking.</li>
+<li>If you email support, the email service processes your address, message and any device details you choose to include. Contacting support is optional.</li>
 </ul>
-<p><strong>What we use without keeping</strong></p>
+<p><strong>What we use for a specific feature</strong></p>
 <ul>
-<li>With <strong>Show my calendar</strong> on, busy hours from your phone's calendars go to Sobe only for the request at hand (details below) and are not stored on our servers.</li>
-<li><strong>Speaking</strong>: Sobe does not record or keep your voice; only the text it becomes is sent, like a message you typed.</li>
+<li>With <strong>Show my calendar</strong> on, busy time ranges from your phone's calendars are sent with the relevant planning request. Event names are not sent. For an AI request, the ranges may also be sent to Anthropic and subject to its retention terms.</li>
+<li><strong>Speaking</strong>: Sobe does not create a voice recording or upload your voice to its own servers. The text produced by speech recognition is handled like a typed message.</li>
 </ul>
 <p><strong>What we do not collect</strong></p>
 <ul>
-<li>We do not collect your location, contacts or photos.</li>
-<li>We do not show ads, track you across apps or websites, or use analytics or ad networks.</li>
+<li>We do not collect your precise GPS location, contacts or photos as app features. Service providers may see your IP address when your device connects to them.</li>
+<li>We do not show ads, use ad networks or track you across apps or websites for advertising. Expo Updates' limited update usage analytics described above is separate from advertising.</li>
 </ul>
 <h2>How we use it</h2>
 <ul>
@@ -137,28 +148,31 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 </ul>
 <p>We do not sell your information or use it for advertising.</p>
 <h2>Who we share it with</h2>
-<p>Sobe runs on two service providers:</p>
+<p>The following services help run Sobe:</p>
 <ul>
-<li><strong>Supabase</strong>: sign-in and the storage of your data (tasks, day hours, chats).</li>
+<li><strong>Supabase</strong>: email verification and password reset codes, password sign-in, and infrastructure for accounts and sessions, tasks, day hours, chats, plan proposals, consent and Planning Streak.</li>
 <li><strong>Anthropic (Claude)</strong>: the AI that writes Sobe's replies. With your explicit permission, your message, relevant task IDs/titles/dates/times/durations/statuses (up to the coming seven days for plan requests), wake and sleep times, local day/time, time zone and recent chat history are sent to Anthropic to produce replies and plan suggestions. With &quot;Show my calendar&quot; on, today's and tomorrow's busy time ranges are sent too (start and end times only, without event names). Your profile name, account email and password are not added separately; if you write them in a message, they are sent as part of that message.</li>
+<li><strong>Expo Updates</strong>: distributes app updates and processes the installation identifier and error information described above.</li>
+<li><strong>Apple and Google</strong>: may process information for the sign-in method you choose and your phone's speech recognition service. Email you send to support also passes through an email provider.</li>
 </ul>
-<p>These providers process your information only to provide this service. We do not share it with anyone else unless the law requires it.</p>
+<p>We do not sell your information. Providers may have their own security, retention and legal obligations; deleting data inside Sobe cannot by itself reverse their processing.</p>
 <h2>What stays on your phone</h2>
 <ul>
 <li><strong>Notifications</strong>: Task, focus and Planning Streak reminders are scheduled locally on your phone; nothing is sent to a server for them. One switch in Profile manages them and is off by default on new installs. If you previously enabled only task reminders, that choice stays in place; streak reminders will not start without your explicit approval. A streak reminder may arrive at 8 pm local time if you have not opened the app that day. Your name is used only in the local notification text; a visit on another device may not immediately cancel a reminder here.</li>
 <li><strong>Add to phone calendar</strong>: when on, your tasks are written to a separate &quot;Sobe&quot; calendar on your phone.</li>
-<li><strong>Show my calendar</strong>: Off by default. If you turn it on in Profile, Sobe reads the calendars on your phone (except the &quot;Sobe&quot; calendar) to show that day's busy hours in Plan and to keep tasks off them. Event names are used only on your phone and are never sent to any server. For Save the Day and when you talk to Sobe, only the busy time ranges (start and end) are sent, and they are not stored. All-day events, events marked &quot;free&quot; and cancelled events are ignored. You can turn it off in Profile at any time.</li>
+<li><strong>Show my calendar</strong>: Off by default. If you turn it on in Profile, Sobe reads the calendars on your phone (except the &quot;Sobe&quot; calendar) to show that day's busy hours in Plan and to keep tasks off them. Event names are used only on your phone and are never sent to any server. For Save the Day and when you talk to Sobe, busy time ranges (start and end) are sent with the request; they are not added to the tasks database as separate calendar events. Ranges sent to Anthropic for an AI request may be subject to its retention terms. All-day events, events marked &quot;free&quot; and cancelled events are ignored. You can turn it off in Profile at any time.</li>
 <li><strong>Speaking</strong>: when you tap the microphone, your speech is turned into text by your phone's own speech recognition service (Apple on iPhone, Google on Android), which may use its own servers to process your voice. Sobe does not record or keep your voice and does not send it to Sobe's servers. Microphone and speech recognition permission is asked the first time; you can withdraw it in your phone's Settings.</li>
-<li><strong>Close the day and streak celebration</strong>: the date you last closed the day and whether the streak celebration was shown that day are stored on this device.</li>
+<li><strong>Planning Streak</strong>: daily visits and celebration claims are linked to your account so the same streak appears across devices. Local notification preferences remain on this device.</li>
 <li><strong>Your language choice</strong> is stored on your phone.</li>
 </ul>
 <h2>About the AI</h2>
 <p>Sobe's replies are generated by AI and can be wrong. Sobe does not give medical, psychological, legal or financial advice. When you type a request, Sobe suggests a change to your plan and nothing changes until you tap &quot;Apply to plan&quot;. When you say it with the microphone, the suggestion is applied to your plan right away; you can undo it with &quot;Undo&quot; on the card within a few minutes.</p>
 <p>Before your first Sobe AI request, we separately ask permission for this sharing. You can choose &quot;Not now&quot; and continue to manage tasks manually and use Save the Day. Permission is stored with your account. You can withdraw it at any time in Profile → Sobe AI data sharing; new AI requests are then blocked. A request already sent cannot be recalled. If you want to allow sharing again, Sobe asks at your next AI use.</p>
 <h2>How long we keep it</h2>
-<p>Your information is kept while your account exists. When you delete a task, that task is deleted. Your chats stay in your account; Sobe uses today's conversation to keep a chat going within the same day. You can permanently delete all your chats and plan suggestions at any time in Profile → Delete chat history; tasks already in your plan stay. When you delete your account, all of your information (tasks, waiting items, day hours, chats, suggestions, reports and usage records) is permanently deleted.</p>
+<p>Chats and plan proposals are stored with your account. Profile → Delete chat history removes conversations and their linked proposals; tasks already applied to your plan remain. A separate AI request ledger, which can contain copies of messages and replies for safe retries, and replies and reasons sent through &quot;Report&quot; are not removed by deleting chat history; they may remain until the account is deleted. Deleting your account removes the Supabase Auth account and linked application database rows. Providers' logs, backups and previously transmitted data may follow their own retention rules; we cannot guarantee simultaneous deletion of those copies.</p>
+<p>Under Anthropic's published standard API terms, inputs and outputs are generally deleted within 30 days, with exceptions for safety, legal obligations or separate agreements. This statement does not verify the specific retention configuration of Sobe's Anthropic account. Deleting a chat or account in Sobe does not immediately delete data already sent to Anthropic. Expo and Supabase technical records are also subject to their own retention terms.</p>
 <h2>Deleting your account</h2>
-<p>You can delete your account and all of your information at any time in the app: <strong>Profile → Delete account</strong>. This cannot be undone.</p>
+<p>You can delete your account and its linked application database rows in the app: <strong>Profile → Delete account</strong>. This cannot be undone; the third-party retention terms above still apply.</p>
 <h2>Your rights</h2>
 <p>You have the right to access your information and to ask for it to be corrected or deleted. You can do most of this yourself in the app; for anything else, write to us. Depending on where you live, you may have further rights under laws such as the GDPR or Turkey's KVKK.</p>
 <h2>Children</h2>
