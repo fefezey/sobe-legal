@@ -23,13 +23,13 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 <nav><a href="#tr">Türkçe</a><a href="#en">English</a><span>·</span><a href="delete-account.html">Hesabını silmek / Delete your account</a><a href="support.html">Destek / Support</a></nav>
 <section id="tr" lang="tr">
 <h1>Sobe Gizlilik Politikası</h1>
-<p>Son güncelleme: 1 Aralık 2026</p>
+<p>Son güncelleme: 2 Aralık 2026</p>
 <p>Sobe, gününü planlamana ve plan bozulduğunda yeniden toparlamana yardım eden bir uygulamadır. Bu metin, Sobe'yi kullanırken hangi bilgilerinin tutulduğunu, neden tutulduğunu ve nasıl silebileceğini anlatır.</p>
 <h2>Topladığımız bilgiler</h2>
 <p><strong>Hesap bilgileri</strong></p>
 <ul>
-<li>E-posta adresin ve hesabına verilen kullanıcı kimliği Supabase Auth'ta saklanır. E-posta ile kayıt olurken şifre oluşturursun; e-postana gönderilen kod adresini doğrular. Normal girişte e-posta ve şifre kullanılır. Şifreni unuttuğunda kayıtlı ve uygun bir hesaba sıfırlama kodu gönderilebilir. Şifren Supabase Auth tarafından doğrulanır; uygulama şifreni kendi veritabanında tutmaz.</li>
-<li>Kayıt olurken yazdığın ad hesap profiline eklenir ve Profil'de değiştirilebilir. Apple ile girişte Apple'dan adını ve e-posta adresini isteriz; Apple'ın e-postamı gizle seçeneği kullanılırsa yönlendirme adresi gelebilir. Doğum tarihini istemiyoruz.</li>
+<li>E-posta adresin ve hesabına verilen kullanıcı kimliği Supabase Auth'ta saklanır. E-posta ile kayıt ve kodla girişte adresine tek kullanımlık kod gönderilir. Mevcut şifreli hesaplarda e-posta/şifre girişi devam eder; hesabında güvenlik koduyla şifre belirleyebilir veya değiştirebilirsin. Şifreni unuttuğunda uygun bir hesaba sıfırlama kodu gönderilebilir. Şifren Supabase Auth tarafından doğrulanır; uygulama şifreni kendi veritabanında tutmaz.</li>
+<li>Kayıtta seçtiğin benzersiz kullanıcı adı hesabına bağlı özel bir tabloda saklanır; diğer kullanıcılara ait kullanıcı adı ve e-posta eşleşmeleri gösterilmez. Sana nasıl hitap edileceği ayrı bir profil alanıdır; eski hesapların mevcut adları korunur. Apple ile girişte Apple'dan adını ve e-posta adresini isteriz; Apple'ın e-postamı gizle seçeneği kullanılırsa yönlendirme adresi gelebilir. Doğum tarihini istemiyoruz.</li>
 <li>Tanıtım sonrası misafir olarak Plan'ı keşfedebilirsin. Bu aşamada Sobe hesabı oluşturulmaz; görev kaydetmek veya hesap gerektiren bir işlemi yapmak istediğinde kayıt/giriş istenir. Expo'nun uygulama güncelleme hizmeti misafirken de aşağıda anlatılan teknik verileri işleyebilir.</li>
 </ul>
 <p><strong>Senin oluşturduğun içerik</strong></p>
@@ -68,7 +68,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 <h2>Bilgilerini kimlerle paylaşıyoruz</h2>
 <p>Sobe'yi çalıştırırken şu hizmetler devreye girer:</p>
 <ul>
-<li><strong>Supabase</strong>: E-posta doğrulama ve şifre sıfırlama kodları, şifreli giriş, hesap/oturum kayıtları, görevler, gün saatleri, sohbetler, plan önerileri, izinler ve Planlama Serisi için altyapı.</li>
+<li><strong>Supabase</strong>: E-posta doğrulama, kodla giriş ve şifre sıfırlama kodları, şifreli giriş, kullanıcı adları, hesap/oturum kayıtları, görevler, gün saatleri, sohbetler, plan önerileri, izinler ve Planlama Serisi için altyapı.</li>
 <li><strong>Anthropic (Claude)</strong>: Sobe'nin cevaplarını üreten yapay zekâ. Açık izin verirsen Sobe'ye yazdığın mesaj, ilgili görevlerinin kimlik/başlık/tarih/saat/süre/durum bilgileri (plan isteğinde en fazla önümüzdeki yedi gün), uyanış ve uyku saatlerin, yerel gün/saat, saat dilimi ve yakın sohbet geçmişin cevap ve plan önerisi üretmek için Anthropic'e gönderilir. &quot;Takvimimi göster&quot; açıksa bugünün ve yarının dolu saat aralıkları da (yalnızca başlangıç ve bitiş saatleri, etkinlik adları olmadan) gönderilir. Hesap profilindeki adın, e-posta adresin ve şifren ayrıca eklenmez; bunları mesajına yazarsan mesajın parçası olarak gönderilir.</li>
 <li><strong>Expo Updates</strong>: Güncellemeleri dağıtır; yukarıda belirtilen kurulum kimliği ve hata bilgilerini işler.</li>
 <li><strong>Apple ve Google</strong>: Seçtiğin hesap girişi ve telefonundaki konuşma tanıma hizmeti kapsamında ilgili bilgileri işleyebilir. Destek için gönderdiğin e-posta ayrıca posta hizmeti üzerinden iletilir.</li>
@@ -105,13 +105,13 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 <hr>
 <section id="en" lang="en">
 <h1>Sobe Privacy Policy</h1>
-<p>Last updated: 1 December 2026</p>
+<p>Last updated: 2 December 2026</p>
 <p>Sobe helps you plan your day and pull it back together when plans slip. This page explains what information Sobe keeps, why, and how you can delete it.</p>
 <h2>What we collect</h2>
 <p><strong>Account</strong></p>
 <ul>
-<li>Your email address and assigned account ID are stored with Supabase Auth. You create a password when signing up by email; a code sent to your email verifies the address. Normal sign-in uses your email and password. If you forget your password, a reset code may be sent to a registered, eligible account. Supabase Auth verifies your password; the app does not store it in its own database.</li>
-<li>The name you enter when signing up is added to your account profile and can be changed in Profile. For Sign in with Apple, we request your name and email; Apple may provide a private relay address if you choose Hide My Email. We do not ask for your date of birth.</li>
+<li>Your email address and assigned account ID are stored with Supabase Auth. Email sign-up and code sign-in send a one-time code to your address. Existing password accounts can still sign in with email and password; you can set or change a password using a security code. If you forget it, a reset code may be sent to an eligible account. Supabase Auth verifies passwords; the app does not store them in its own database.</li>
+<li>The unique username you choose at sign-up is stored in a private account table; other users' username-to-email mappings are not shown. The name Sobe uses to greet you is a separate profile field; existing account names are preserved. For Sign in with Apple, we request your name and email; Apple may provide a private relay address if you choose Hide My Email. We do not ask for your date of birth.</li>
 <li>You can explore Plan as a guest after the introduction. This does not create a Sobe account; saving a task or using another account feature prompts sign-up or sign-in. Expo's update service may still process the technical data described below during guest use.</li>
 </ul>
 <p><strong>Content you create</strong></p>
@@ -150,7 +150,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 <h2>Who we share it with</h2>
 <p>The following services help run Sobe:</p>
 <ul>
-<li><strong>Supabase</strong>: email verification and password reset codes, password sign-in, and infrastructure for accounts and sessions, tasks, day hours, chats, plan proposals, consent and Planning Streak.</li>
+<li><strong>Supabase</strong>: email verification, code sign-in and password reset codes, password sign-in, usernames, and infrastructure for accounts and sessions, tasks, day hours, chats, plan proposals, consent and Planning Streak.</li>
 <li><strong>Anthropic (Claude)</strong>: the AI that writes Sobe's replies. With your explicit permission, your message, relevant task IDs/titles/dates/times/durations/statuses (up to the coming seven days for plan requests), wake and sleep times, local day/time, time zone and recent chat history are sent to Anthropic to produce replies and plan suggestions. With &quot;Show my calendar&quot; on, today's and tomorrow's busy time ranges are sent too (start and end times only, without event names). Your profile name, account email and password are not added separately; if you write them in a message, they are sent as part of that message.</li>
 <li><strong>Expo Updates</strong>: distributes app updates and processes the installation identifier and error information described above.</li>
 <li><strong>Apple and Google</strong>: may process information for the sign-in method you choose and your phone's speech recognition service. Email you send to support also passes through an email provider.</li>
