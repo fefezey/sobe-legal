@@ -28,7 +28,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 <h2>Topladığımız bilgiler</h2>
 <p><strong>Hesap bilgileri</strong></p>
 <ul>
-<li>E-posta adresin ve hesabına verilen kullanıcı kimliği Supabase Auth'ta saklanır. E-posta ile kayıt ve kodla girişte adresine tek kullanımlık kod gönderilir. Mevcut şifreli hesaplarda e-posta/şifre girişi devam eder; hesabında güvenlik koduyla şifre belirleyebilir veya değiştirebilirsin. Şifreni unuttuğunda uygun bir hesaba sıfırlama kodu gönderilebilir. Şifren Supabase Auth tarafından doğrulanır; uygulama şifreni kendi veritabanında tutmaz.</li>
+<li>E-posta adresin ve hesabına verilen kullanıcı kimliği Supabase Auth'ta saklanır. E-posta ile kayıt sırasında adresine tek kullanımlık doğrulama kodu gönderilir. E-posta veya kullanıcı adı ve şifreyle giriş yapabilirsin; hesabında güvenlik koduyla şifre belirleyebilir veya değiştirebilirsin. Şifreni unuttuğunda uygun bir hesaba sıfırlama kodu gönderilebilir. Şifren Supabase Auth tarafından doğrulanır; uygulama şifreni kendi veritabanında tutmaz.</li>
 <li>Kayıtta seçtiğin benzersiz kullanıcı adı hesabına bağlı özel bir tabloda saklanır; diğer kullanıcılara ait kullanıcı adı ve e-posta eşleşmeleri gösterilmez. Sana nasıl hitap edileceği ayrı bir profil alanıdır; eski hesapların mevcut adları korunur. Apple ile girişte Apple'dan adını ve e-posta adresini isteriz; Apple'ın e-postamı gizle seçeneği kullanılırsa yönlendirme adresi gelebilir. Doğum tarihini istemiyoruz.</li>
 <li>Tanıtım sonrası misafir olarak Plan'ı keşfedebilirsin. Bu aşamada Sobe hesabı oluşturulmaz; görev kaydetmek veya hesap gerektiren bir işlemi yapmak istediğinde kayıt/giriş istenir. Expo'nun uygulama güncelleme hizmeti misafirken de aşağıda anlatılan teknik verileri işleyebilir.</li>
 </ul>
@@ -110,7 +110,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 <h2>What we collect</h2>
 <p><strong>Account</strong></p>
 <ul>
-<li>Your email address and assigned account ID are stored with Supabase Auth. Email sign-up and code sign-in send a one-time code to your address. Existing password accounts can still sign in with email and password; you can set or change a password using a security code. If you forget it, a reset code may be sent to an eligible account. Supabase Auth verifies passwords; the app does not store them in its own database.</li>
+<li>Your email address and assigned account ID are stored with Supabase Auth. Email sign-up sends a one-time verification code to your address. You can sign in with your email address or username and password; you can set or change a password using a security code. If you forget it, a reset code may be sent to an eligible account. Supabase Auth verifies passwords; the app does not store them in its own database.</li>
 <li>The unique username you choose at sign-up is stored in a private account table; other users' username-to-email mappings are not shown. The name Sobe uses to greet you is a separate profile field; existing account names are preserved. For Sign in with Apple, we request your name and email; Apple may provide a private relay address if you choose Hide My Email. We do not ask for your date of birth.</li>
 <li>You can explore Plan as a guest after the introduction. This does not create a Sobe account; saving a task or using another account feature prompts sign-up or sign-in. Expo's update service may still process the technical data described below during guest use.</li>
 </ul>
